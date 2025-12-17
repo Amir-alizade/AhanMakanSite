@@ -1,0 +1,70 @@
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url(../images/img-2-body.jpg);
+    /* background-size: cover; */
+    /* background-repeat: no-repeat; */
+    background-position: center;
+    height: 90vh;
+
+}
+
+.Login-txt {
+    text-align: center;
+
+}
+
+.container {
+    width: 70%;
+    height: 80vh;
+    margin-right: auto;
+    margin-left: auto;
+    background-color: rgba(158, 158, 158, 0.8);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    margin-top: 5rem;
+}
+
+.box {
+    width: 50%;
+    height: 60vh;
+    color: rgb(0, 0, 0);
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 2rem;
+    padding: 10px;
+}
+
+.input {
+    width: 100%;
+    height: 3rem;
+    margin-bottom: 2rem;
+    border-radius: 10px;
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.style-input {
+    outline: none;
+    border: none;
+    border: 2px solid rgb(255, 255, 255);
+    color: white;
+    font-size: 20px;
+    font-weight: 100;
+    background-color: #ffffff00;
+}
+
+#btn {
+    width: 100%;
+    height: 3rem;
+    color: rgb(0, 0, 0);
+    background-color: rgb(196, 196, 196);
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    font-weight: 900;
+    font-size: 18px;
+}

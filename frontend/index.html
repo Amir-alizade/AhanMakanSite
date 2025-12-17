@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحه اصلی</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <div class="container">
+            <div class="login-call">
+                <button class="prophile-button" id="login-register-button">ثبت نام / ورود</button>
+                <button class="call-button">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 call-icone">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M14.25 9.75v-4.5m0 4.5h4.5m-4.5 0 6-6m-3 18c-8.284 0-15-6.716-15-15V4.5A2.25 2.25 0 0 1 4.5 2.25h1.372c.516 0 .966.351 1.091.852l1.106 4.423c.11.44-.054.902-.417 1.173l-1.293.97a1.062 1.062 0 0 0-.38 1.21 12.035 12.035 0 0 0 7.143 7.143c.441.162.928-.004 1.21-.38l.97-1.293a1.125 1.125 0 0 1 1.173-.417l4.423 1.106c.5.125.852.575.852 1.091V19.5a2.25 2.25 0 0 1-2.25 2.25h-2.25Z" />
+                    </svg>
+                    درخواست مشاوره
+                </button>
+                <!-- <a href="tel:09121234567" class="call-button">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 call-icone">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14.25 9.75v-4.5m0 4.5h4.5m-4.5 0 6-6m-3 18c-8.284 0-15-6.716-15-15V4.5A2.25 2.25 0 0 1 4.5 2.25h1.372c.516 0 .966.351 1.091.852l1.106 4.423c.11.44-.054.902-.417 1.173l-1.293.97a1.062 1.062 0 0 0-.38 1.21 12.035 12.035 0 0 0 7.143 7.143c.441.162.928-.004 1.21-.38l.97-1.293a1.125 1.125 0 0 1 1.173-.417l4.423 1.106c.5.125.852.575.852 1.091V19.5a2.25 2.25 0 0 1-2.25 2.25h-2.25Z" />
+                </svg>
+  درخواست مشاوره              
+                </a> -->
+            </div>
+            <div class="Search-input">
+                <input type="search" class="search" placeholder="نام محصول را وارد کنید...">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 search-icone">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                </svg>
+            </div>
+            <div class="logo">
+                <img id="Logo" src="#" alt="Logo">
+            </div>
+                <div class="header-meno">
+                    <div class="header-meno-text-1" id="txt-1">
+                        قیمت روز محصولات
+                        <svg xmlns="http://www.w3.org/2000/svg" id="txt-5" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 flash">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                        </svg>
+                    </div>
+                    <div class="header-meno-text-1" id="txt-2">
+                        جدول وزن آهن آلات
+                        <svg xmlns="http://www.w3.org/2000/svg" id="txt-5" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 flash">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                        </svg>
+                    </div>
+                    <div class="header-meno-text-1" id="txt-3">
+                        هزینه حمل آهن آلات
+                    </div>
+                    <div class="header-meno-text-1" id="txt-4">
+                        ارتباط با ما
+                        <svg xmlns="http://www.w3.org/2000/svg" id="txt-5" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 flash">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                        </svg>
+                    </div>
+                    <div class="header-meno-text-1" id="txt-5">
+                        درباره ما
+                    </div>
+                    <div class="header-meno-text-1" id="txt-6">
+                        خدمات ما
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" style="width: 1.2rem; bottom: 1.7rem;" stroke="currentColor" class="size-6 flash">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="phoneNumber">
+                    <h3>
+                        <span class="span-phoneNumber">021</span>-12345678
+                    </h3>
+                </div>
+        </div>
+    </div>
+    
+    <div class="main">
+        <!-- <div class="slider">
+            <img src="images/img-6-body.jpg" id="slider-image" class="slider-img" alt="slider">
+        </div> -->
+        <div class="slider">
+            <img src="images/img-2-body.jpg" class="slide active" alt="slide">
+            <img src="images/img-3-body.jpg" class="slide" alt="slide">
+            <img src="images/img-4-body.jpg" class="slide" alt="slide">
+        </div>
+
+
+
+        <div class="products-titr">
+            <!-- products titr icon in the right h2 -->
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 products-list-icon">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 12h16.5m-16.5 3.75h16.5M3.75 19.5h16.5M5.625 4.5h12.75a1.875 1.875 0 0 1 0 3.75H5.625a1.875 1.875 0 0 1 0-3.75Z" />
+            </svg>
+            <!-- products titr text -->
+            <h2 class="products-list-text">
+                دسته بندی محصولات
+            </h2>
+            <hr class="hr-products-titr">
+        </div>
+        <!-- products box [images / text / more option] -->
+        <div class="products-box">
+            <div class="product-1-list-in-main-page">
+                <img src="images/angel-menu.webp" alt="product-image" class="products-image-style">
+            </div>
+            <div class="product-1-list-in-main-page">
+                <img src="images/etesalat.webp" alt="product-image" class="products-image-style">
+            </div>
+            <div class="product-1-list-in-main-page">
+                <img src="images/varagh-menu.webp" alt="product-image" class="products-image-style">
+            </div>
+            <div class="product-1-list-in-main-page">
+                <img src="images/tir-menu.webp" alt="product-image" class="products-image-style">
+            </div>
+            <div class="product-1-list-in-main-page line-2">
+                <img src="images/profile-menu.webp" alt="product-image" class="products-image-style">
+            </div>
+            <div class="product-1-list-in-main-page line-2">
+                <img src="images/milgerd-menu.webp" alt="product-image" class="products-image-style">
+            </div>
+            <div class="product-1-list-in-main-page line-2">
+                <img src="images/maftuli.webp" alt="product-image" class="products-image-style">
+            </div>
+            <div class="product-1-list-in-main-page line-2">
+                <img src="images/lule-menu.webp" alt="product-image" class="products-image-style">
+            </div>
+        </div>
+        <div class="price-titr">
+            <!-- products titr icon in the right h2 -->
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 products-list-icon">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z" />
+            </svg>
+            <!-- price titr text -->
+            <h2 class="price-list-text">
+                قیمت آهن آلات امروز
+            </h2>
+            <hr class="hr-price-titr">
+            <h2 class="price-list-text-2">
+                قیمت ها+ارزش افزوده
+            </h2>
+        </div>
+        <!-- creat producs meno button -->
+        <div class="products-button">
+            <button id="btn-products-name-1" class="btn-products-name active">پروفیل سیاه</button>
+            <button id="btn-products-name-2" class="btn-products-name">قوطی مبلی</button>
+            <button id="btn-products-name-3" class="btn-products-name">لوله سیاه</button>
+            <button id="btn-products-name-4" class="btn-products-name">لوله مبلی</button>
+        </div>
+        <div class="tabel-products">
+            <table class="product-table">
+                <thead>
+                    <tr>
+                        <th>کد محصول</th>
+                        <th>نام محصول</th>
+                        <th>قیمت</th>
+                        <th>موجودی</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>میلگرد ۱۲ آجدار</td>
+                        <td>۵۰۰٬۰۰۰ تومان</td>
+                        <td>۲۵۰ شاخه</td>
+                    </tr>
+                    <tr>
+                        <td>102</td>
+                        <td>نبشی ۴×۴</td>
+                        <td>۳۲۰٬۰۰۰ تومان</td>
+                        <td>۱۲۰ شاخه</td>
+                    </tr>
+                    <tr>
+                        <td>103</td>
+                        <td>تیرآهن ۱۴</td>
+                        <td>۱٬۲۰۰٬۰۰۰ تومان</td>
+                        <td>۸۰ شاخه</td>
+                        </tr>
+                    <tr>
+                        <td>103</td>
+                        <td>تیرآهن ۱۴</td>
+                        <td>۱٬۲۰۰٬۰۰۰ تومان</td>
+                        <td>۸۰ شاخه</td>
+                    </tr>
+                    <tr>
+                        <td>103</td>
+                        <td>تیرآهن ۱۴</td>
+                        <td>۱٬۲۰۰٬۰۰۰ تومان</td>
+                        <td>۸۰ شاخه</td>
+                    </tr>
+                    <tr>
+                        <td>103</td>
+                        <td>تیرآهن ۱۴</td>
+                        <td>۱٬۲۰۰٬۰۰۰ تومان</td>
+                        <td>۸۰ شاخه</td>
+                    </tr>
+                </tbody>
+                </table>
+        </div>
+    </div>
+
+    <div class="fouter">
+
+    </div>
+
+
+    <script src="app.js"></script>
+</body>
+</html>
